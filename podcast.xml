@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title><![CDATA[CODE-DARD OMNIVERSE]]></title>
+    <link>https://t.me/codedardomniverse</link>
+    <description><![CDATA[Zihin Mimarisi, Varsayım Yasası, felsefi analizler, sesli uygulamalar ve oturum kayıtları.]]></description>
+    <language>tr</language>
+    <itunes:author>CODE-DARD OMNIVERSE</itunes:author>
+    <itunes:owner>
+      <itunes:name>CODE-DARD OMNIVERSE</itunes:name>
+      <itunes:email>codedardomniverse@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Religion &amp; Spirituality" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title><![CDATA[CODE-DARD OMNIVERSE - Zihin Mimarisi Test Bolumu]]></title>
+      <description><![CDATA[Spotify, Apple Podcasts ve Deezer RSS akışı ilk doğrulama kaydı.]]></description>
+      <pubDate>Sat, 12 Dec 2026 17:28:16 GMT</pubDate>
+      <guid isPermaLink="false">https://archive.org/download/codedard-2026-12-12-a74c6e6c/codedard-2026-12-12-a74c6e6c_kayit.txt#CODE-DARD OMNIVERSE - Zihin Mimarisi Test Bolumu</guid>
+      <enclosure url="https://archive.org/download/codedard-2026-12-12-a74c6e6c/codedard-2026-12-12-a74c6e6c_kayit.txt" length="1500000" type="audio/mpeg" />
+      <itunes:author>CODE-DARD OMNIVERSE</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
